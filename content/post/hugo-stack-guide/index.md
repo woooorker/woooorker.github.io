@@ -1,6 +1,7 @@
 ---
 title: "博客重构记：从 Hexo 到 Hugo + Stack，基于 GitHub Actions 自动部署"
 date: 2026-12-30T18:00:00+08:00
+slug: "hugo-stack-guide"
 image: "cover.jpg"
 draft: false
 description: "为什么把博客从 Hexo 迁移到 Hugo + Stack：更轻量的环境、毫秒级构建、卡片式阅读体验，以及以后如何只用一个 Markdown 文件发文章。"
@@ -42,6 +43,7 @@ blog/
 ---
 title: "我的新文章标题"
 date: 2026-12-31T10:00:00+08:00
+slug: "hugo-stack-guide"
 draft: false
 description: "一句话摘要，会显示在首页卡片上。"
 categories: ["环境配置"]

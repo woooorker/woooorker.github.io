@@ -1,6 +1,7 @@
 ---
 title: "Python 环境管理速查：venv、pip 与 Conda 怎么选"
 date: 2026-12-24T10:00:00+08:00
+slug: "python-env-best-practices"
 image: "cover.jpg"
 draft: false
 description: "项目一多，依赖冲突、解释器串用就接踵而来。这篇笔记梳理轻量 venv 与 Conda 的分工、requirements 锁定以及常见排错命令。"

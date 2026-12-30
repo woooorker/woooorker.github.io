@@ -1,6 +1,7 @@
 ---
 title: "Linux 命令行生存指南：文件、权限、进程与网络"
 date: 2026-12-05T10:00:00+08:00
+slug: "linux-cli-survival-guide"
 image: "cover.jpg"
 draft: false
 description: "登录一台陌生的 Linux 服务器，最先该敲哪几条命令？整理磁盘排查、文件查找、权限修改、后台运行和端口占用等高频场景。"

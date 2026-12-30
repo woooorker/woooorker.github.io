@@ -1,6 +1,7 @@
 ---
 title: "Hello World"
 date: 2022-04-20T09:00:00+08:00
+slug: "hello-world"
 draft: false
 description: "Hexo 初始示例文章，保留于新博客归档中。"
 categories: ["随笔记录"]

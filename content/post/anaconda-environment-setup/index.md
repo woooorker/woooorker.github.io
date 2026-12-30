@@ -1,6 +1,7 @@
 ---
 title: "使用 Anaconda 配置 Python 环境"
 date: 2022-04-20T10:00:00+08:00
+slug: "anaconda-environment-setup"
 draft: false
 description: "个人在 Linux 服务器上安装 Anaconda、切换清华镜像源、创建与切换虚拟环境以及安装 PyTorch / Python 包的实操记录。"
 categories: ["环境配置"]

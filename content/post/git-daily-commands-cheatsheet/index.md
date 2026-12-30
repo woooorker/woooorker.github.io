@@ -1,6 +1,7 @@
 ---
 title: "Git 日常协作与急救命令速查笔记"
 date: 2026-12-16T10:00:00+08:00
+slug: "git-daily-commands-cheatsheet"
 image: "cover.jpg"
 draft: false
 description: "从仓库初始化、分支管理到误改回退、撤销暂存，把日常开发最高频的 Git 操作整理成一份可以随手翻的速查表。"

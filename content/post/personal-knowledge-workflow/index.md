@@ -1,6 +1,7 @@
 ---
 title: "把碎片信息变成长期资产：我的轻量知识管理工作流"
 date: 2026-11-28T10:00:00+08:00
+slug: "personal-knowledge-workflow"
 draft: false
 description: "收藏夹越堆越多，真正用上的却很少。与其追求完美的笔记软件，不如建立一套“记录—整理—复用—输出”的最小闭环。"
 categories: ["效率思考"]

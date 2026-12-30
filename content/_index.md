@@ -1,5 +1,5 @@
 ---
-title: "首页"
+title: "woooorker · 技术笔记"
 menu:
     main:
         name: 首页
