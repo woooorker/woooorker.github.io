@@ -1,30 +1,59 @@
-# woooorker · 技术笔记（Hugo + Stack）
+# woooorker · 技术笔记（Astro + AstroPaper）
 
 在线博客：**https://woooorker.github.io/**
 
-本仓库使用 **Hugo（v0.171.2）+ Stack 主题（v4.0.4）** 构建，替代了早期的 Hexo 博客，通过 **GitHub Actions** 自动部署到 GitHub Pages。
+本站基于 **Astro + AstroPaper** 构建，使用 **pnpm 11** 管理依赖，通过 **GitHub Actions** 自动部署到 GitHub Pages。界面已通过主题原生 i18n 配置为简体中文，内置 Pagefind 离线全文搜索。
 
-## 日常发文
+## 目录结构
 
-1. 在 `content/post/` 下新建一个英文目录，如 `content/post/my-new-post/`。
-2. 新建 `index.md`，头部填写 Front Matter（参考现有文章），正文使用 Markdown 编写。
-3. 封面图命名为 `cover.jpg` 放在同一目录，并在 Front Matter 中写 `image: "cover.jpg"`。
-4. 提交并推送到 `master` 分支，GitHub Actions 会自动构建并上线。
+- `astro-paper.config.ts`：站点标题、描述、社交链接、搜索/目录等功能开关
+- `astro.config.ts`：Astro、i18n（默认 `zh-CN`）与字体配置
+- `src/content/posts/*.md`：博客文章（文件名即文章 URL slug）
+- `src/content/pages/about.md`：“关于”页面
+- `src/i18n/lang/zh-CN.ts`：中文界面文案
+- `public/`：静态资源与旧网址兼容跳转页
+- `.github/workflows/deploy.yml`：自动构建与发布流水线
+
+## 新增文章
+
+在 `src/content/posts/` 下新建一个英文 `.md` 文件（例如 `my-new-post.md`），顶部写：
+
+```markdown
+---
+author: "woooorker"
+pubDatetime: 2026-12-31T12:00:00+08:00
+title: "我的新文章标题"
+featured: false
+draft: false
+tags:
+  - "Python"
+description: "一句话摘要。"
+---
+
+正文内容……
+```
+
+然后推送：
+
+```bash
+git add -A
+git commit -m "Add new post"
+git push origin master
+```
+
+推送后 GitHub Actions 会自动执行 `pnpm install --frozen-lockfile` 和 `pnpm run build` 并发布 `dist` 目录。
 
 ## 本地开发
 
-需要 Hugo Extended `0.171.2` 和 Dart Sass `1.108.2`：
+需要 Node.js ≥ 22.23.4 和 pnpm 11.3.0：
 
 ```bash
-git clone --recurse-submodules https://github.com/woooorker/woooorker.github.io.git
-cd woooorker.github.io
-hugo server -D
+pnpm install
+pnpm run dev
+pnpm run build
 ```
 
-## 历史版本备份
+## 历史备份标签
 
-重构前的版本已保存在 Git 标签 `backup-before-hugo` 中，可随时查看或恢复。
-
-## 封面图致谢
-
-部分初始封面图来自 Hugo Stack 主题示例站中附带的 Unsplash 摄影作品（Unsplash License）。
+- `backup-before-hugo`：Hexo 静态文件与单文件版首页
+- `backup-before-astropaper`：Hugo + Stack 版本
